@@ -18,6 +18,7 @@
     "assets/min-so-cushion-ramadan-nights.png": "fd23566a921ab02fa09f9e1f91866096a5c9284da8043771568bf7e534d81ee5",
     "assets/min-so-custom-home-cushion.jpg": "76676b1dd22e3adfbb9a344b9be1684003d15891b5da26baedfe390c6473eaa8",
     "assets/min-so-custom-xl-pouches.jpg": "16148ec7bdbce0782d17da877007c738d2a750665f41607b94b3667b48a69044",
+    "assets/min-so-drawstring-bag-studio-poster.webp": "65c16ca3fb0ad88e0ed23979eafbb0ce39c46cf46488c79da0447fee4f0161bd",
     "assets/min-so-floral-tote.png": "0b780208b468c84e0aa20dcb89e001cf164e3e40850b0f1460f247f16784566a",
     "assets/min-so-good-things-tote.png": "af514807cf5fd5f975ec73e67bae80ba1c51f780035d5f97d4194eea26c90261",
     "assets/min-so-logo.png": "cde12931697508a0893315d0972d395ddf1daa30b228e28f1cff2dd0ba9fa6d5",
@@ -29,16 +30,24 @@
     "assets/min-so-new-sunshine.jpg": "1aaf143f4f5d6ef65d92684965dfc913f2313ddca860c15ab385306489db53eb",
     "assets/min-so-new-you-decide.jpg": "e019a2d13ecd0e92327160ae9ed8c7a84e3603cf75404fb254ac9aa06ccf729d",
     "assets/min-so-night-garden-20.png": "d2802b06b32f9f9e4000f76771960704a09a96a65f945a4117cf3ac95c80d97e",
+    "assets/min-so-past-bubbles-tote.webp": "48a5b162b6043c6f6a7b94738922b85463510cb7de7433bf6ed9e20fadf1de87",
+    "assets/min-so-past-cherries-tote.webp": "1bfaeb49a8c1c0d6e7a821bf9b68c255ba6c1538c8efb63ec0009a1c5d0e15e1",
+    "assets/min-so-past-finger-heart-tote.webp": "a28e68733c880079c7d9313741498e8b3c2fbfbe5cd89f028dc704ba94e48c5c",
+    "assets/min-so-past-panda-tote.webp": "14aa3e285b5249aac699c0a674e680c7200e7d79e0ce8a9dddf40633a020a1fb",
+    "assets/min-so-past-peace-dove-tote.webp": "46cfd529b511a63c4b4663ad5e8a3415823606f2e59297254e8178c6011a509c",
+    "assets/min-so-past-pink-giraffe-tote.webp": "8d108ee90e73a391a54f968c3f3c61ba63b87212287438219831a1b2a305cef5",
+    "assets/min-so-past-wildflower-tote.webp": "e73bc3c7b2b6c510e7d4e30688c97dea6728caed9d52e0212bdaad49b2d0c183",
+    "assets/min-so-past-you-complete-me-tote.webp": "c06fbbdaa084495ec4606f89d9a2644823ad8ceb7cdc10254152caf3a866ef55",
     "assets/min-so-relax-tote.jpg": "140221483b1d905b77e1b04dd21b9d924fec12416e36b0f523df8553fbd886ab",
     "assets/min-so-sun-tote.jpg": "f7d6659b276f2e64055798a1bc3285cd45090e03d2d5ad94cfa2fb0a7da2f47f",
     "assets/min-so-xl-pouches-black-white.png": "678d2ad9a8844969a4f3174ea2d63e4cfc071b4b2ab649e59cbfe31dabdc1a89",
     "assets/min-so-you-decide-tote.jpg": "109d11b3545b2eca707a3c3f45819f0b12798bd3892a91291df020491602af1a",
     "assets/minso-hero-botanical-sprig.png": "9eb94eb584cbabf5df7b3da4e9a93051c919c73c64a4479d029b41c2103aeb07",
     "assets/minso-hero-embroidery-hoop.png": "87f3cb8e1596453462b56a684e364748bbe999298267c32647276e8ab43501de",
-    "index.html": "175d38a9cab789a96ccc4c2fc4e559dc4fcc23687babd911a49bfcc094b13d34",
-    "script.js": "416cbbc3f2ac27031480f9ec79e270029ee4eefae25d18d31d0c1bc7276da86f",
-    "style.css": "a1bc84e3d2085e52195aee259f03754d54bf48cf4a7c74f81170273c6d18d899"
+    "index.html": "af1201ad75405e6505ae02652ec1f6d868a8ba980aac305817d483f761aafb11",
+    "script.js": "cde3ce880b3169a3aba4b9efe56c7a2fe3a4cc2f1c1ff959e749c59b35d53ddf",
+    "style.css": "f1c31f902f3641c7d0c465c26358fe9f8c6fb395ab6119712d269c0949e77268"
   },
   "schema": 1,
-  "version": "06f34b8ef6f4e166d8583e697aabff489c8705cd376f6e666d05530b01023cee"
+  "version": "3048dcc3f2f6a0dd8e5c50bb1b96ab2ce19c71ccb66da4a74b12f4b22eb032b1"
 }
