@@ -20,7 +20,7 @@ const translations = {
     workVideoName: "Drawstring Bag",
     workVideoAction: "Ask about this bag",
     workVideoFallback: "Open the bag demonstration video",
-    workVideoCaption: "The original demonstration · press play to watch",
+    workVideoCaption: "Watch the bag in motion · pause anytime",
     workMore: "More from our hands",
     workMoreIntro: "A few more pieces from the Min-So collection.",
     workWildflower: "Wildflower Tote",
@@ -175,7 +175,7 @@ const translations = {
     workVideoName: "شنطة بتتلمّ بالشدّ",
     workVideoAction: "اسألي عن الشنطة دي",
     workVideoFallback: "افتحي فيديو تجربة الشنطة",
-    workVideoCaption: "التصوير الأصلي · اضغطي تشغيل وشوفي الفكرة",
+    workVideoCaption: "شوفي الفكرة وهي بتتحرّك · تقدري توقفي الفيديو في أي وقت",
     workMore: "ولسه عندنا حكايات تانية",
     workMoreIntro: "لمحات كمان من قطع Min-So.",
     workWildflower: "شنطة ورد ملوّن",
@@ -537,6 +537,47 @@ function setupCustomOrderSlideshow() {
 
   control.hidden = false;
   return updateControl;
+}
+
+function setupWorkVideo() {
+  const video = document.querySelector(".work-video");
+  const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
+  let inView = false;
+  let pausedByVisitor = false;
+  let automaticPauses = 0;
+  video.muted = true;
+  video.loop = true;
+
+  function pauseAutomatically() {
+    if (!video.paused) {
+      automaticPauses += 1;
+      video.pause();
+    }
+  }
+
+  function updatePlayback() {
+    if (!inView || document.hidden) {
+      pauseAutomatically();
+    } else if (!pausedByVisitor && !reducedMotion.matches && video.paused) {
+      // Native controls remain available if the browser requires a user gesture.
+      video.play().catch(() => {});
+    }
+  }
+
+  video.addEventListener("pause", () => {
+    if (automaticPauses) automaticPauses -= 1;
+    else pausedByVisitor = true;
+  });
+  video.addEventListener("play", () => { pausedByVisitor = false; });
+  document.addEventListener("visibilitychange", updatePlayback);
+  reducedMotion.addEventListener("change", () => {
+    if (reducedMotion.matches) pauseAutomatically();
+    updatePlayback();
+  });
+  new IntersectionObserver(([entry]) => {
+    inView = entry.isIntersecting && entry.intersectionRatio >= 0.35;
+    updatePlayback();
+  }, { threshold: [0, 0.35] }).observe(video);
 }
 
 function getProductCommerce(product) {
@@ -907,5 +948,6 @@ const observer = new IntersectionObserver((entries) => {
 document.querySelectorAll(".reveal").forEach((element) => observer.observe(element));
 setActiveGalleryItem(0);
 const updateCustomOrderControl = setupCustomOrderSlideshow();
+setupWorkVideo();
 setLanguage(currentLanguage);
 loadProductCatalog();
