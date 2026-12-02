@@ -19,6 +19,7 @@
     "assets/min-so-custom-home-cushion.jpg": "76676b1dd22e3adfbb9a344b9be1684003d15891b5da26baedfe390c6473eaa8",
     "assets/min-so-custom-xl-pouches.jpg": "16148ec7bdbce0782d17da877007c738d2a750665f41607b94b3667b48a69044",
     "assets/min-so-drawstring-bag-studio-poster.webp": "65c16ca3fb0ad88e0ed23979eafbb0ce39c46cf46488c79da0447fee4f0161bd",
+    "assets/min-so-drawstring-bag-studio.mp4.webp": "fd733674ff10b49be0d7385b318a8cd648b31f15551dae008c4a4bd99078d5d1",
     "assets/min-so-floral-tote.png": "0b780208b468c84e0aa20dcb89e001cf164e3e40850b0f1460f247f16784566a",
     "assets/min-so-good-things-tote.png": "af514807cf5fd5f975ec73e67bae80ba1c51f780035d5f97d4194eea26c90261",
     "assets/min-so-logo.png": "cde12931697508a0893315d0972d395ddf1daa30b228e28f1cff2dd0ba9fa6d5",
@@ -44,10 +45,10 @@
     "assets/min-so-you-decide-tote.jpg": "109d11b3545b2eca707a3c3f45819f0b12798bd3892a91291df020491602af1a",
     "assets/minso-hero-botanical-sprig.png": "9eb94eb584cbabf5df7b3da4e9a93051c919c73c64a4479d029b41c2103aeb07",
     "assets/minso-hero-embroidery-hoop.png": "87f3cb8e1596453462b56a684e364748bbe999298267c32647276e8ab43501de",
-    "index.html": "af1201ad75405e6505ae02652ec1f6d868a8ba980aac305817d483f761aafb11",
-    "script.js": "cde3ce880b3169a3aba4b9efe56c7a2fe3a4cc2f1c1ff959e749c59b35d53ddf",
+    "index.html": "9f8fcc15381b133a9c011e6f925a095cc228bd5a4cff60189e3c3f73a701f945",
+    "script.js": "53be58733476727babdc0cbf2ab7208b046a68de6569fc1d6753937bd8c37971",
     "style.css": "f1c31f902f3641c7d0c465c26358fe9f8c6fb395ab6119712d269c0949e77268"
   },
   "schema": 1,
-  "version": "3048dcc3f2f6a0dd8e5c50bb1b96ab2ce19c71ccb66da4a74b12f4b22eb032b1"
+  "version": "3fc0442882bf044dd4059dbed765398e3fe197398991672052106eda91245f83"
 }

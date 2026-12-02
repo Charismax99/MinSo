@@ -9,6 +9,8 @@ on:
       - script.js
       - assets/**
       - tools/build_app_ui.py
+      - tools/test_build_app_ui.py
+      - tools/test_app_video_sources.cjs
       - .github/workflows/publish-app-ui.yml
   workflow_dispatch:
 
@@ -38,8 +40,15 @@ jobs:
           for attempt in 1 2 3; do
             git fetch --no-tags origin main
             git checkout --detach FETCH_HEAD
-            python3 tools/build_app_ui.py
-            git add -- app-ui.json
+            python3 -m unittest tools.test_build_app_ui
+            node tools/test_app_video_sources.cjs
+            python3 tools/build_app_ui.py --generated-paths "$RUNNER_TEMP/minso-generated-media.txt"
+            git add -- app-ui.json script.js
+            while IFS= read -r asset; do
+              if [ -e "$asset" ] || git ls-files --error-unmatch -- "$asset" >/dev/null 2>&1; then
+                git add -- "$asset"
+              fi
+            done < "$RUNNER_TEMP/minso-generated-media.txt"
             if git diff --cached --quiet; then
               exit 0
             fi
