@@ -23,8 +23,8 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css?v=back-to-top-1">
-    <script src="script.js?v=back-to-top-1" defer></script>
+    <link rel="stylesheet" href="style.css?v=sysera-size-4">
+    <script src="script.js?v=mobile-shop-2" defer></script>
   </head>
   <body>
     <header class="site-header" id="page-top" tabindex="-1">
@@ -342,10 +342,123 @@
         </div>
       </section>
 
-      <section class="gallery section-shell reveal" aria-labelledby="gallery-title">
-        <div class="section-heading">
-          <p class="section-kicker" data-i18n="fromOurHands">From our hands</p>
-          <h2 id="gallery-title" data-i18n="galleryTitle">A peek at what we make</h2>
+      <section class="gallery past-work section-shell reveal" aria-labelledby="gallery-title">
+        <div class="work-heading">
+          <div class="section-heading">
+            <p class="section-kicker" data-i18n="workKicker">A little inspiration, stitched by hand</p>
+            <h2 id="gallery-title" data-i18n="workTitle">Past creations</h2>
+          </div>
+          <p class="work-intro" data-i18n="workIntro">Pieces we have made before. Find a detail you love, and let it inspire something of your own.</p>
+        </div>
+        <article class="work-feature" aria-labelledby="work-video-title">
+          <div class="work-video-wrap">
+            <video class="work-video" controls playsinline preload="none" poster="assets/min-so-drawstring-bag-poster.webp" aria-labelledby="work-video-title" aria-describedby="work-video-description">
+              <source src="assets/min-so-drawstring-bag-demo.mp4" type="video/mp4">
+              <a href="assets/min-so-drawstring-bag-demo.mp4" data-i18n="workVideoFallback">Open the bag demonstration video</a>
+            </video>
+          </div>
+          <div class="work-feature-copy">
+            <p class="section-kicker" data-i18n="workVideoKicker">See the idea in motion</p>
+            <h3 id="work-video-title" data-i18n="workVideoTitle">Lay it flat.&#10;Pull it together.</h3>
+            <p id="work-video-description" data-i18n="workVideoDescription">Lay the bag flat, add your things, then pull the straps to gather it up. A little demonstration says it best.</p>
+            <a class="product-order work-video-action" data-work-order="workVideoName" href="https://wa.me/201032252236?text=Hi+Min-So%21+I%E2%80%99d+love+a+piece+inspired+by+Drawstring+Bag.+Could+we+discuss+making+something+similar%3F+%F0%9F%A4%8E" target="_blank" rel="noopener noreferrer"><span data-i18n="workVideoAction">Ask about this bag</span></a>
+            <p class="work-video-caption" data-i18n="workVideoCaption">The original demonstration · press play to watch</p>
+          </div>
+        </article>
+        <div class="work-grid">
+          <article class="work-card" aria-labelledby="work-wildflower-title">
+            <button class="work-photo" type="button" data-work-image aria-label="View larger image: Wildflower Tote">
+              <img src="assets/min-so-past-wildflower-tote.webp" alt="Black Min-So tote with colourful embroidered flowers and green stems" data-alt-i18n="workWildflowerAlt" loading="lazy" decoding="async">
+              <span class="work-photo-hint" data-i18n="productViewImage">View larger image</span>
+            </button>
+            <div class="work-card-copy">
+              <p class="work-card-kicker" data-i18n="workPrevious">Previously handmade</p>
+              <h3 id="work-wildflower-title" data-i18n="workWildflower">Wildflower Tote</h3>
+              <a class="work-order" data-work-order="workWildflower" href="https://wa.me/201032252236?text=Hi+Min-So%21+I%E2%80%99d+love+a+piece+inspired+by+Wildflower+Tote.+Could+we+discuss+making+something+similar%3F+%F0%9F%A4%8E" target="_blank" rel="noopener noreferrer"><span data-i18n="workAction">I’d love something similar</span></a>
+            </div>
+          </article>
+          <article class="work-card" aria-labelledby="work-cherries-title">
+            <button class="work-photo" type="button" data-work-image aria-label="View larger image: Cherry Tote">
+              <img src="assets/min-so-past-cherries-tote.webp" alt="Cream Min-So tote with embroidered red cherries and green leaves" data-alt-i18n="workCherriesAlt" loading="lazy" decoding="async">
+              <span class="work-photo-hint" data-i18n="productViewImage">View larger image</span>
+            </button>
+            <div class="work-card-copy">
+              <p class="work-card-kicker" data-i18n="workPrevious">Previously handmade</p>
+              <h3 id="work-cherries-title" data-i18n="workCherries">Cherry Tote</h3>
+              <a class="work-order" data-work-order="workCherries" href="https://wa.me/201032252236?text=Hi+Min-So%21+I%E2%80%99d+love+a+piece+inspired+by+Cherry+Tote.+Could+we+discuss+making+something+similar%3F+%F0%9F%A4%8E" target="_blank" rel="noopener noreferrer"><span data-i18n="workAction">I’d love something similar</span></a>
+            </div>
+          </article>
+          <article class="work-card" aria-labelledby="work-panda-title">
+            <button class="work-photo" type="button" data-work-image aria-label="View larger image: Panda Tote">
+              <img src="assets/min-so-past-panda-tote.webp" alt="Cream Min-So tote with a black and white panda between green bamboo stems" data-alt-i18n="workPandaAlt" loading="lazy" decoding="async">
+              <span class="work-photo-hint" data-i18n="productViewImage">View larger image</span>
+            </button>
+            <div class="work-card-copy">
+              <p class="work-card-kicker" data-i18n="workPrevious">Previously handmade</p>
+              <h3 id="work-panda-title" data-i18n="workPanda">Panda Tote</h3>
+              <a class="work-order" data-work-order="workPanda" href="https://wa.me/201032252236?text=Hi+Min-So%21+I%E2%80%99d+love+a+piece+inspired+by+Panda+Tote.+Could+we+discuss+making+something+similar%3F+%F0%9F%A4%8E" target="_blank" rel="noopener noreferrer"><span data-i18n="workAction">I’d love something similar</span></a>
+            </div>
+          </article>
+          <article class="work-card" aria-labelledby="work-bubbles-title">
+            <button class="work-photo" type="button" data-work-image aria-label="View larger image: Bubbles Tote">
+              <img src="assets/min-so-past-bubbles-tote.webp" alt="Cream Min-So tote with Bubbles from The Powerpuff Girls and small colourful flowers" data-alt-i18n="workBubblesAlt" loading="lazy" decoding="async">
+              <span class="work-photo-hint" data-i18n="productViewImage">View larger image</span>
+            </button>
+            <div class="work-card-copy">
+              <p class="work-card-kicker" data-i18n="workPrevious">Previously handmade</p>
+              <h3 id="work-bubbles-title" data-i18n="workBubbles">Bubbles Tote</h3>
+              <a class="work-order" data-work-order="workBubbles" href="https://wa.me/201032252236?text=Hi+Min-So%21+I%E2%80%99d+love+a+piece+inspired+by+Bubbles+Tote.+Could+we+discuss+making+something+similar%3F+%F0%9F%A4%8E" target="_blank" rel="noopener noreferrer"><span data-i18n="workAction">I’d love something similar</span></a>
+            </div>
+          </article>
+          <article class="work-card" aria-labelledby="work-you-complete-me-title">
+            <button class="work-photo" type="button" data-work-image aria-label="View larger image: You Complete Me Tote">
+              <img src="assets/min-so-past-you-complete-me-tote.webp" alt="Black Min-So tote with two embroidered puzzle pieces, a red heart and You Complete Me lettering" data-alt-i18n="workPuzzleAlt" loading="lazy" decoding="async">
+              <span class="work-photo-hint" data-i18n="productViewImage">View larger image</span>
+            </button>
+            <div class="work-card-copy">
+              <p class="work-card-kicker" data-i18n="workPrevious">Previously handmade</p>
+              <h3 id="work-you-complete-me-title" data-i18n="workPuzzle">You Complete Me Tote</h3>
+              <a class="work-order" data-work-order="workPuzzle" href="https://wa.me/201032252236?text=Hi+Min-So%21+I%E2%80%99d+love+a+piece+inspired+by+You+Complete+Me+Tote.+Could+we+discuss+making+something+similar%3F+%F0%9F%A4%8E" target="_blank" rel="noopener noreferrer"><span data-i18n="workAction">I’d love something similar</span></a>
+            </div>
+          </article>
+          <article class="work-card" aria-labelledby="work-finger-heart-title">
+            <button class="work-photo" type="button" data-work-image aria-label="View larger image: Finger Heart Tote">
+              <img src="assets/min-so-past-finger-heart-tote.webp" alt="Cream Min-So tote with an embroidered hand making a finger heart and a red heart above it" data-alt-i18n="workHeartAlt" loading="lazy" decoding="async">
+              <span class="work-photo-hint" data-i18n="productViewImage">View larger image</span>
+            </button>
+            <div class="work-card-copy">
+              <p class="work-card-kicker" data-i18n="workPrevious">Previously handmade</p>
+              <h3 id="work-finger-heart-title" data-i18n="workHeart">Finger Heart Tote</h3>
+              <a class="work-order" data-work-order="workHeart" href="https://wa.me/201032252236?text=Hi+Min-So%21+I%E2%80%99d+love+a+piece+inspired+by+Finger+Heart+Tote.+Could+we+discuss+making+something+similar%3F+%F0%9F%A4%8E" target="_blank" rel="noopener noreferrer"><span data-i18n="workAction">I’d love something similar</span></a>
+            </div>
+          </article>
+          <article class="work-card" aria-labelledby="work-pink-giraffe-title">
+            <button class="work-photo" type="button" data-work-image aria-label="View larger image: Pink Giraffe Tote">
+              <img src="assets/min-so-past-pink-giraffe-tote.webp" alt="Cream Min-So tote with a pink embroidered giraffe" data-alt-i18n="workGiraffeAlt" loading="lazy" decoding="async">
+              <span class="work-photo-hint" data-i18n="productViewImage">View larger image</span>
+            </button>
+            <div class="work-card-copy">
+              <p class="work-card-kicker" data-i18n="workPrevious">Previously handmade</p>
+              <h3 id="work-pink-giraffe-title" data-i18n="workGiraffe">Pink Giraffe Tote</h3>
+              <a class="work-order" data-work-order="workGiraffe" href="https://wa.me/201032252236?text=Hi+Min-So%21+I%E2%80%99d+love+a+piece+inspired+by+Pink+Giraffe+Tote.+Could+we+discuss+making+something+similar%3F+%F0%9F%A4%8E" target="_blank" rel="noopener noreferrer"><span data-i18n="workAction">I’d love something similar</span></a>
+            </div>
+          </article>
+          <article class="work-card" aria-labelledby="work-peace-dove-title">
+            <button class="work-photo" type="button" data-work-image aria-label="View larger image: Peace Dove Tote">
+              <img src="assets/min-so-past-peace-dove-tote.webp" alt="Black Min-So tote with a white embroidered dove carrying a leafy branch" data-alt-i18n="workDoveAlt" loading="lazy" decoding="async">
+              <span class="work-photo-hint" data-i18n="productViewImage">View larger image</span>
+            </button>
+            <div class="work-card-copy">
+              <p class="work-card-kicker" data-i18n="workPrevious">Previously handmade</p>
+              <h3 id="work-peace-dove-title" data-i18n="workDove">Peace Dove Tote</h3>
+              <a class="work-order" data-work-order="workDove" href="https://wa.me/201032252236?text=Hi+Min-So%21+I%E2%80%99d+love+a+piece+inspired+by+Peace+Dove+Tote.+Could+we+discuss+making+something+similar%3F+%F0%9F%A4%8E" target="_blank" rel="noopener noreferrer"><span data-i18n="workAction">I’d love something similar</span></a>
+            </div>
+          </article>
+        </div>
+        <p class="work-note" data-i18n="workNote">These are previous creations. Designs, materials and the possibility of making a similar piece are confirmed with us on WhatsApp.</p>
+        <div class="work-more-heading">
+          <h3 data-i18n="workMore">More from our hands</h3>
+          <p data-i18n="workMoreIntro">A few more pieces from the Min-So collection.</p>
         </div>
         <div class="gallery-carousel" data-gallery-carousel>
           <button class="gallery-control gallery-previous" type="button" data-gallery-previous aria-label="Previous gallery image">
@@ -411,9 +524,9 @@
 
     <footer class="site-footer reveal">
       <img src="assets/min-so-logo.png" alt="" width="72" height="72" loading="lazy" decoding="async">
-      <p>© Min-So</p>
+      <p dir="ltr">© Min-So</p>
       <a class="footer-instagram" href="https://instagram.com/MinSoHandmade" target="_blank" rel="noopener noreferrer"><bdi class="social-handle" dir="ltr">@MinSoHandmade</bdi></a>
-      <small><span data-i18n="footerLove">Handmade with love</span> 🤍 <span class="fb-dot" aria-hidden="true"></span><span class="footer-credit"><span class="powered-by-label" data-i18n="footerPoweredBy">Powered by:</span> <a class="fb-link" href="https://sysera.tech/" target="_blank" rel="noopener noreferrer" dir="ltr">SysEra ◈</a></span></small>
+      <small><span data-i18n="footerLove">Handmade with love</span> 🤍 <span class="fb-dot" aria-hidden="true"></span><span class="footer-credit"><a class="sysera-brand-credit" href="https://sysera.tech/" target="_blank" rel="noopener noreferrer"><span class="powered-by-label" data-i18n="footerPoweredBy">Powered by:</span><span class="sysera-mark" dir="ltr"><span class="sysera-node" aria-hidden="true"></span><span class="sysera-name">SYS<span>ERA</span></span><span class="sysera-arrow" aria-hidden="true">↗</span></span></a></span></small>
     </footer>
     <div class="lightbox" data-lightbox role="dialog" aria-modal="true" aria-hidden="true" hidden>
       <button class="lightbox-close" type="button" data-lightbox-close aria-label="Close image viewer"><span aria-hidden="true">&#215;</span></button>

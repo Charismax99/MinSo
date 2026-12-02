@@ -6,6 +6,39 @@ const WHATSAPP_URL = "https://wa.me/201032252236";
 
 const translations = {
   en: {
+    productDetails: "Product details",
+    workKicker: "A little inspiration, stitched by hand",
+    workTitle: "Past creations",
+    workIntro: "Pieces we have made before. Find a detail you love, and let it inspire something of your own.",
+    workNote: "These are previous creations. Designs, materials and the possibility of making a similar piece are confirmed with us on WhatsApp.",
+    workPrevious: "Previously handmade",
+    workAction: "I’d love something similar",
+    workOrderMessage: "Hi Min-So! I’d love a piece inspired by {piece}. Could we discuss making something similar? 🤎",
+    workVideoKicker: "See the idea in motion",
+    workVideoTitle: "Lay it flat.\nPull it together.",
+    workVideoDescription: "Lay the bag flat, add your things, then pull the straps to gather it up. A little demonstration says it best.",
+    workVideoName: "Drawstring Bag",
+    workVideoAction: "Ask about this bag",
+    workVideoFallback: "Open the bag demonstration video",
+    workVideoCaption: "The original demonstration · press play to watch",
+    workMore: "More from our hands",
+    workMoreIntro: "A few more pieces from the Min-So collection.",
+    workWildflower: "Wildflower Tote",
+    workWildflowerAlt: "Black Min-So tote with colourful embroidered flowers and green stems",
+    workCherries: "Cherry Tote",
+    workCherriesAlt: "Cream Min-So tote with embroidered red cherries and green leaves",
+    workPanda: "Panda Tote",
+    workPandaAlt: "Cream Min-So tote with a black and white panda between green bamboo stems",
+    workBubbles: "Bubbles Tote",
+    workBubblesAlt: "Cream Min-So tote with Bubbles from The Powerpuff Girls and small colourful flowers",
+    workPuzzle: "You Complete Me Tote",
+    workPuzzleAlt: "Black Min-So tote with two embroidered puzzle pieces, a red heart and You Complete Me lettering",
+    workHeart: "Finger Heart Tote",
+    workHeartAlt: "Cream Min-So tote with an embroidered hand making a finger heart and a red heart above it",
+    workGiraffe: "Pink Giraffe Tote",
+    workGiraffeAlt: "Cream Min-So tote with a pink embroidered giraffe",
+    workDove: "Peace Dove Tote",
+    workDoveAlt: "Black Min-So tote with a white embroidered dove carrying a leafy branch",
     newBag1: "You Decide",
     newBag1Alt: "Light tote bag with You Decide design",
     newBag2: "Bubble Tea",
@@ -128,6 +161,39 @@ const translations = {
     whatsappToast: "Message us anytime 🤍"
   },
   ar: {
+    productDetails: "تفاصيل القطعة",
+    workKicker: "كل قطعة وراها حكاية",
+    workTitle: "من شغل إيدينا",
+    workIntro: "قطع نفّذناها قبل كده، ممكن تلهمك بفكرة لقطعتك الخاصة. اختاري التفصيلة اللي شبهك، ونحكي في الباقي.",
+    workNote: "دي أعمال سابقة. تفاصيل التصميم والخامات وإمكانية تنفيذ قطعة شبيهة بنأكدها معاكي على واتساب.",
+    workPrevious: "من أعمالنا السابقة",
+    workAction: "عايزة حاجة زي دي",
+    workOrderMessage: "هاي Min-So! عجبني تصميم «{piece}» وحابة أعرف إمكانية تنفيذ حاجة شبيهة ليه 🤎",
+    workVideoKicker: "الفكرة وهي بتتحرّك",
+    workVideoTitle: "مفرودة قدامك،\nشنطة في إيدك.",
+    workVideoDescription: "افردي الشنطة، حطّي حاجتك، وبشدّة من الإيدين بتتلمّ وتبقى جاهزة تتشال. شوفي الفكرة في الفيديو.",
+    workVideoName: "شنطة بتتلمّ بالشدّ",
+    workVideoAction: "اسألي عن الشنطة دي",
+    workVideoFallback: "افتحي فيديو تجربة الشنطة",
+    workVideoCaption: "التصوير الأصلي · اضغطي تشغيل وشوفي الفكرة",
+    workMore: "ولسه عندنا حكايات تانية",
+    workMoreIntro: "لمحات كمان من قطع Min-So.",
+    workWildflower: "شنطة ورد ملوّن",
+    workWildflowerAlt: "شنطة مين سو سوداء بتطريز زهور ملونة وسيقان خضراء",
+    workCherries: "شنطة الكريز",
+    workCherriesAlt: "شنطة مين سو كريمية بتطريز كريز أحمر وورق أخضر",
+    workPanda: "شنطة الباندا",
+    workPandaAlt: "شنطة مين سو كريمية عليها باندا أبيض وأسود بين سيقان بامبو خضراء",
+    workBubbles: "شنطة بابلز",
+    workBubblesAlt: "شنطة مين سو كريمية عليها بابلز من فتيات القوة وزهور صغيرة ملونة",
+    workPuzzle: "شنطة You Complete Me",
+    workPuzzleAlt: "شنطة مين سو سوداء بتطريز قطعتي بازل وقلب أحمر وعبارة You Complete Me",
+    workHeart: "شنطة قلب بإيدك",
+    workHeartAlt: "شنطة مين سو كريمية بتطريز إيد بتعمل علامة قلب وفوقها قلب أحمر",
+    workGiraffe: "شنطة الزرافة الوردية",
+    workGiraffeAlt: "شنطة مين سو كريمية بتطريز زرافة وردية",
+    workDove: "شنطة حمامة السلام",
+    workDoveAlt: "شنطة مين سو سوداء بتطريز حمامة بيضاء شايلة غصن بأوراق",
     newBag1: "إنتِ تقرري",
     newBag1Alt: "توتي باج فاتحة برسمة وعبارة You decide",
     newBag2: "بابل تي",
@@ -277,6 +343,28 @@ const categoryTabList = document.querySelector("[data-category-tablist]");
 const bottomNav = document.querySelector("[data-bottom-nav]");
 const backToTop = document.querySelector("[data-back-to-top]");
 const catalogCards = [...document.querySelectorAll("[data-product-id]")];
+const mobileShop = matchMedia("(max-width: 51.99rem)");
+const productDetails = catalogCards.flatMap((card) => {
+  const specs = card.querySelector(".product-specs");
+  if (!specs) return [];
+  const details = document.createElement("details");
+  details.className = "product-details";
+  details.open = !mobileShop.matches;
+  const summary = document.createElement("summary");
+  const label = document.createElement("span");
+  label.dataset.i18n = "productDetails";
+  label.textContent = translations.en.productDetails;
+  const icon = document.createElement("span");
+  icon.className = "product-details-icon";
+  icon.setAttribute("aria-hidden", "true");
+  summary.append(label, icon);
+  specs.before(details);
+  details.append(summary, specs);
+  return [details];
+});
+mobileShop.addEventListener("change", () => {
+  productDetails.forEach((details) => { details.open = !mobileShop.matches; });
+});
 const productOrders = [];
 const productColorGroup = document.querySelector("[data-product-color-group]");
 const productColorChoice = productColorGroup.closest(".product-color-choice");
@@ -290,6 +378,8 @@ const galleryViewport = document.querySelector("[data-gallery-viewport]");
 const galleryItems = [...document.querySelectorAll(".gallery-item")];
 const galleryImages = [...document.querySelectorAll(".gallery-item img")];
 const productImageButtons = [...document.querySelectorAll("[data-product-image]")];
+const workImageButtons = [...document.querySelectorAll("[data-work-image]")];
+const workImages = workImageButtons.map((button) => button.querySelector("img"));
 const galleryOpenButtons = [...document.querySelectorAll("[data-gallery-index]")];
 const galleryPrevious = document.querySelector("[data-gallery-previous]");
 const galleryNext = document.querySelector("[data-gallery-next]");
@@ -371,6 +461,14 @@ function setLanguage(language) {
   const customOrderUrl = new URL(WHATSAPP_URL);
   customOrderUrl.searchParams.set("text", translations[language].customOrderMessage);
   customOrderLink.href = customOrderUrl.toString();
+  document.querySelectorAll("[data-work-order]").forEach((link) => {
+    const url = new URL(WHATSAPP_URL);
+    url.searchParams.set("text", translations[language].workOrderMessage.replace("{piece}", translations[language][link.dataset.workOrder]));
+    link.href = url.toString();
+  });
+  workImageButtons.forEach((button) => {
+    button.setAttribute("aria-label", `${translations[language].productViewImage}: ${button.querySelector("img").alt}`);
+  });
   updateCustomOrderControl();
   languageLabel.textContent = language === "ar" ? "الإنجليزية" : "Arabic";
   languageButton.setAttribute("aria-label", language === "ar" ? "Switch to English" : "Switch to Arabic");
@@ -737,6 +835,9 @@ function closeLightbox() {
 
 galleryOpenButtons.forEach((button, index) => {
   button.addEventListener("click", () => openLightbox(index, button));
+});
+workImageButtons.forEach((button, index) => {
+  button.addEventListener("click", () => openLightbox(index, button, workImages));
 });
 productImageButtons.forEach((button) => {
   button.addEventListener("click", () => {
